@@ -8,7 +8,7 @@
 
 [Kelvia](https://kelvia.app/?source=github_mcp) is a shared task manager for
 people and coding agents. One concrete use: [hand off an unfinished task from
-Claude Code to Codex](https://kelvia.app/blog/claude-code-codex-handoff?source=github_mcp).
+Claude Code to Codex](https://kelvia.app/landing-assets/claude-code-codex-handoff.html?source=github_mcp).
 The guide includes a copyable repo-file handoff that works without Kelvia,
 then shows when a shared task helps. Through the
 [Model Context Protocol](https://modelcontextprotocol.io), an agent can create
