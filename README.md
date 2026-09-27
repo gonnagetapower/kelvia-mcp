@@ -7,7 +7,10 @@
 [![kelvia-mcp MCP server](https://glama.ai/mcp/servers/gonnagetapower/kelvia-mcp/badges/score.svg)](https://glama.ai/mcp/servers/gonnagetapower/kelvia-mcp)
 
 [Kelvia](https://kelvia.app/?source=github_mcp) is a shared task manager for
-people and coding agents. Through the
+people and coding agents. One concrete use: [hand off an unfinished task from
+Claude Code to Codex](https://kelvia.app/blog/claude-code-codex-handoff?source=github_mcp).
+The guide includes a copyable repo-file handoff that works without Kelvia,
+then shows when a shared task helps. Through the
 [Model Context Protocol](https://modelcontextprotocol.io), an agent can create
 and update tasks, move work across a Kanban board, comment, log time, run stages,
 and plan the day. Its changes stay visible and attributed in the same UI the
