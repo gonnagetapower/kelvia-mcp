@@ -6,6 +6,8 @@
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-listed-5b5bd6)](https://registry.modelcontextprotocol.io/?q=kelvia)
 [![kelvia-mcp MCP server](https://glama.ai/mcp/servers/gonnagetapower/kelvia-mcp/badges/score.svg)](https://glama.ai/mcp/servers/gonnagetapower/kelvia-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gonnagetapower-kelvia-mcp-29e63f44/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gonnagetapower-kelvia-mcp-29e63f44)
+
 [Kelvia](https://kelvia.app/?source=github_mcp) is a shared task manager for
 people and coding agents. One concrete use: [hand off an unfinished task from
 Claude Code to Codex](https://kelvia.app/landing-assets/claude-code-codex-handoff.html?source=github_mcp).
